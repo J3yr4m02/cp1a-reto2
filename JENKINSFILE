@@ -21,7 +21,7 @@ pipeline {
                 '''
                 
                 stash name: 'cp1a-reto2',
-                      includes: 'app/*',
+                      includes: 'app/*, test/*',
                       excludes: '.git/**'
 
             }
